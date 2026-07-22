@@ -4,13 +4,13 @@
 
 <div align="center">
 
-<!-- Banner Image — compact height, cropped cover -->
+<!-- Coding Banner — custom SVG -->
 <img
-  src="./assets/banner.png"
-  alt="SR Rony — Full Stack Developer Workspace"
+  src="./assets/banner.svg"
+  alt="SR Rony — Full Stack Developer"
   width="920"
   height="240"
-  style="border-radius: 16px; width: 100%; max-width: 920px; height: 240px; object-fit: cover; object-position: center center; display: block; margin: 0 auto;"
+  style="border-radius: 16px; width: 100%; max-width: 920px; height: auto; display: block; margin: 0 auto;"
 />
 
 <!-- Profile Image — rounded-full with gradient ring -->
