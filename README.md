@@ -4,40 +4,33 @@
 
 <div align="center">
 
-<!-- Coding Banner — custom SVG -->
+<!-- Coding Banner — PNG (GitHub compatible) -->
 <img
-  src="./assets/banner.svg"
-  alt="SR Rony — Full Stack Developer"
+  src="https://raw.githubusercontent.com/SR-Rony/SR-Rony/main/assets/banner.png"
+  alt="SR Rony - Full Stack Developer"
   width="920"
-  height="240"
   style="border-radius: 16px; width: 100%; max-width: 920px; height: auto; display: block; margin: 0 auto;"
 />
 
-<!-- Profile Image — rounded-full with gradient ring -->
-<table align="center" style="margin-top: -72px; border-collapse: separate; border-spacing: 0;">
-<tr>
-<td align="center" style="background: linear-gradient(135deg, #06b6d4, #38bdf8, #6366f1, #a855f7, #ec4899); border-radius: 50%; padding: 5px; box-shadow: 0 0 28px rgba(56, 189, 248, 0.45);">
+<!-- Profile — rounded-full with gradient ring (pre-rendered PNG) -->
 <img
-  src="./assets/profile.png"
+  src="https://raw.githubusercontent.com/SR-Rony/SR-Rony/main/assets/profile-ring.png"
   alt="SR Rony"
-  width="190"
-  height="190"
-  style="border-radius: 50%; display: block; object-fit: cover; border: 4px solid #0f172a;"
+  width="200"
+  height="200"
+  style="margin-top: -72px; display: block; border-radius: 50%;"
 />
-</td>
-</tr>
-</table>
 
 <br />
 
 <h1>SR Rony</h1>
-<h3>Full Stack & Mobile App Developer · Dhaka, Bangladesh</h3>
+<h3>Senior Full Stack & Mobile App Developer · Dhaka, Bangladesh</h3>
 
 <!-- ========================================================= -->
 <!-- ANIMATED TYPING HEADER                                    -->
 <!-- ========================================================= -->
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Full+Stack+%26+Mobile+App+Developer;Building+Scalable+Web+%26+Mobile+Apps;Designing+Production-Ready+REST+APIs;Shipping+Software+That+Users+Rely+On)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Senior+Full+Stack+%26+Mobile+Developer;5%2B+Years+Professional+Experience;Building+Scalable+Web+%26+Mobile+Apps;Shipping+Production-Ready+Software)](https://git.io/typing-svg)
 
 <br />
 
@@ -46,9 +39,10 @@
 <!-- ========================================================= -->
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SR-Rony&label=Profile%20Views&color=0f172a&style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-6366F1?style=for-the-badge&logo=briefcase&logoColor=white)
 ![GitHub User](https://img.shields.io/badge/GitHub-SR--Rony-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Location](https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-334155?style=for-the-badge&logo=google-earth&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Available%20for%20Opportunities-059669?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-059669?style=for-the-badge)
 
 </div>
 
@@ -60,7 +54,7 @@
 
 <div align="center">
 
-### Hi, I'm **SR Rony** — a Full Stack & Mobile App Developer who builds reliable, performant, and user-centered software.
+### Hi, I'm **SR Rony** — a Senior Full Stack & Mobile App Developer with **5+ years** of professional experience.
 
 I craft fast, scalable digital products — from pixel-perfect React & Next.js interfaces and cross-platform React Native apps to secure, production-ready Node.js, NestJS and Express backends. Based in Dhaka, Bangladesh, collaborating with clients and teams worldwide.
 
@@ -68,26 +62,26 @@ I craft fast, scalable digital products — from pixel-perfect React & Next.js i
 <tr>
 <td align="center" width="33%">
 
-**3+ Years**  
+**5+ Years**  
 Professional Experience
 
 </td>
 <td align="center" width="33%">
 
-**Web + Mobile**  
-Full Stack Delivery
+**15+ Projects**  
+Delivered to Production
 
 </td>
 <td align="center" width="33%">
 
-**Production**  
-Deployment Focus
+**Web + Mobile**  
+End-to-End Delivery
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/wave.svg" alt="" width="100%" style="max-width: 920px;" />
+<img src="https://raw.githubusercontent.com/SR-Rony/SR-Rony/main/assets/wave.svg" alt="" width="100%" style="max-width: 920px;" />
 
 </div>
 
@@ -103,31 +97,26 @@ Deployment Focus
 <tr>
 <td width="220" align="center" valign="top">
 
-<table align="center" style="border-collapse: separate; border-spacing: 0;">
-<tr>
-<td align="center" style="background: linear-gradient(135deg, #06b6d4, #38bdf8, #6366f1, #a855f7, #ec4899); border-radius: 50%; padding: 4px; box-shadow: 0 0 22px rgba(56, 189, 248, 0.35);">
 <img
-  src="./assets/profile.png"
+  src="https://raw.githubusercontent.com/SR-Rony/SR-Rony/main/assets/profile-ring-sm.png"
   alt="SR Rony"
-  width="172"
-  height="172"
-  style="border-radius: 50%; display: block; object-fit: cover; border: 3px solid #0f172a;"
+  width="180"
+  height="180"
+  style="border-radius: 50%; display: block;"
 />
-</td>
-</tr>
-</table>
 
 <br />
 
 **SR Rony**  
-Full Stack & Mobile App Developer
+Senior Full Stack & Mobile App Developer
 
 </td>
 <td valign="top">
 
 ```yaml
 name: SR Rony
-role: Full Stack & Mobile App Developer
+role: Senior Full Stack & Mobile App Developer
+experience: 5+ years professional
 location: Dhaka, Bangladesh
 company: Codezyne
 focus: Web Applications, Mobile Apps & Cloud Systems
@@ -147,7 +136,7 @@ fun_fact: I enjoy turning complex ideas into clean, high-performance experiences
 </tr>
 </table>
 
-I'm a results-driven **Full Stack and Mobile App Developer** who builds **Learning Management Systems**, **full stack web applications**, **REST APIs**, and **cloud-based products** designed to scale.
+I'm a results-driven **Senior Full Stack and Mobile App Developer** with **5+ years of professional experience** building **Learning Management Systems**, **full stack web applications**, **REST APIs**, and **cloud-based products** designed to scale.
 
 My work spans the entire development lifecycle — architecture, implementation, testing, deployment, and optimization. I translate complex UI/UX designs into high-performance, accessible interfaces and collaborate across remote, cross-functional teams.
 
@@ -482,21 +471,24 @@ A production-ready **REST API** with JWT authentication, RBAC, validation, and c
 ```mermaid
 timeline
     title Professional Growth Path
+    2021 : Started Professional Development
+         : Front-end foundations and client projects
+         : HTML, CSS, JavaScript, React
     2022 : Freelance Front-End Developer
          : Responsive websites for international clients
          : Figma to production workflows
-    2023 : Remote Full-Stack — Dottyper
-         : React, Next.js & Node.js at scale
+    2023 : Remote Full-Stack - Dottyper
+         : React, Next.js and Node.js at scale
          : Global stakeholder collaboration
-    2024 : Remote Full-Stack — International IT
+    2024 : Remote Full-Stack - International IT
          : End-to-end feature delivery
          : Agile remote engineering
-    2025 : Full-Stack Developer — Codezyne
-         : Production LMS & enterprise apps
-         : NestJS, Prisma & cloud deployments
-    2026 : Scale & Lead
-         : System design & mobile apps
-         : Open source contributions
+    2025 : Full-Stack Developer - Codezyne
+         : Production LMS and enterprise apps
+         : NestJS, Prisma and cloud deployments
+    2026 : Senior Engineer Path
+         : System design and mobile apps
+         : Open source and mentorship
 ```
 
 <br />
@@ -566,6 +558,12 @@ I believe in building in public and contributing to tools that make developers m
 <tr>
 <td align="center" width="25%">
 
+**5+ Years**
+Professional experience across freelance, remote, and product teams.
+
+</td>
+<td align="center" width="25%">
+
 **Full Stack**
 Built and deployed multiple production web applications end-to-end.
 
@@ -574,12 +572,6 @@ Built and deployed multiple production web applications end-to-end.
 
 **API Design**
 Designed secure REST APIs with authentication, validation, and documentation.
-
-</td>
-<td align="center" width="25%">
-
-**Cloud Deployments**
-Deployed applications using Docker and AWS with production-ready configurations.
 
 </td>
 <td align="center" width="25%">
@@ -687,13 +679,13 @@ If you find my work useful, a star on any repository goes a long way.
 
 ---
 
-**SR Rony** · Full Stack & Mobile App Developer
+**SR Rony** · Senior Full Stack & Mobile App Developer
 
 Built with focus. Shipped with care.
 
 <br />
 
-<img src="./assets/footer.svg" alt="Footer" width="100%" style="max-width: 920px; border-radius: 12px;" />
+<img src="https://raw.githubusercontent.com/SR-Rony/SR-Rony/main/assets/footer.svg" alt="Footer" width="100%" style="max-width: 920px; border-radius: 12px;" />
 
 <br />
 
