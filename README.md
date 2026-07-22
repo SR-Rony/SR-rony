@@ -4,24 +4,29 @@
 
 <div align="center">
 
-<!-- Banner Image -->
+<!-- Banner Image — compact height, cropped cover -->
 <img
   src="./assets/banner.png"
   alt="SR Rony — Full Stack Developer Workspace"
-  width="100%"
-  style="border-radius: 16px; max-width: 920px; display: block; margin: 0 auto;"
+  width="920"
+  height="240"
+  style="border-radius: 16px; width: 100%; max-width: 920px; height: 240px; object-fit: cover; object-position: center 35%; display: block; margin: 0 auto;"
 />
 
-<br />
-
-<!-- Profile Image — Circular with Premium Ring -->
+<!-- Profile Image — rounded-full with gradient ring -->
+<table align="center" style="margin-top: -72px; border-collapse: separate; border-spacing: 0;">
+<tr>
+<td align="center" style="background: linear-gradient(135deg, #06b6d4, #38bdf8, #6366f1, #a855f7, #ec4899); border-radius: 50%; padding: 5px; box-shadow: 0 0 28px rgba(56, 189, 248, 0.45);">
 <img
   src="./assets/profile.png"
   alt="SR Rony"
-  width="200"
-  height="200"
-  style="border-radius: 50%; object-fit: cover; border: 5px solid #0f172a; box-shadow: 0 0 0 4px #38bdf8, 0 0 0 8px #6366f1, 0 0 32px rgba(56, 189, 248, 0.45); margin-top: -96px; position: relative; background: #0f172a;"
+  width="190"
+  height="190"
+  style="border-radius: 50%; display: block; object-fit: cover; border: 4px solid #0f172a;"
 />
+</td>
+</tr>
+</table>
 
 <br />
 
@@ -98,13 +103,19 @@ Deployment Focus
 <tr>
 <td width="220" align="center" valign="top">
 
+<table align="center" style="border-collapse: separate; border-spacing: 0;">
+<tr>
+<td align="center" style="background: linear-gradient(135deg, #06b6d4, #38bdf8, #6366f1, #a855f7, #ec4899); border-radius: 50%; padding: 4px; box-shadow: 0 0 22px rgba(56, 189, 248, 0.35);">
 <img
   src="./assets/profile.png"
   alt="SR Rony"
-  width="180"
-  height="180"
-  style="border-radius: 50%; object-fit: cover; border: 4px solid #0f172a; box-shadow: 0 0 0 3px #38bdf8, 0 0 0 6px #6366f1, 0 0 24px rgba(56, 189, 248, 0.35); background: #0f172a;"
+  width="172"
+  height="172"
+  style="border-radius: 50%; display: block; object-fit: cover; border: 3px solid #0f172a;"
 />
+</td>
+</tr>
+</table>
 
 <br />
 
