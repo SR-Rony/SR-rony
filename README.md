@@ -10,7 +10,7 @@
   alt="SR Rony — Full Stack Developer Workspace"
   width="920"
   height="240"
-  style="border-radius: 16px; width: 100%; max-width: 920px; height: 240px; object-fit: cover; object-position: center 35%; display: block; margin: 0 auto;"
+  style="border-radius: 16px; width: 100%; max-width: 920px; height: 240px; object-fit: cover; object-position: center center; display: block; margin: 0 auto;"
 />
 
 <!-- Profile Image — rounded-full with gradient ring -->
