@@ -1,16 +1,38 @@
 <!-- ========================================================= -->
-<!-- HERO BANNER                                               -->
+<!-- HERO BANNER & PROFILE                                     -->
 <!-- ========================================================= -->
 
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=220&section=header&text=YOUR_NAME&fontSize=48&fontColor=e2e8f0&animation=twinkling)
+<!-- Banner Image -->
+<img
+  src="./assets/banner.png"
+  alt="SR Rony — Full Stack Developer Workspace"
+  width="100%"
+  style="border-radius: 16px; max-width: 920px; display: block; margin: 0 auto;"
+/>
+
+<br />
+
+<!-- Profile Image — Circular with Premium Ring -->
+<img
+  src="./assets/profile.png"
+  alt="SR Rony"
+  width="200"
+  height="200"
+  style="border-radius: 50%; object-fit: cover; border: 5px solid #0f172a; box-shadow: 0 0 0 4px #38bdf8, 0 0 0 8px #6366f1, 0 0 32px rgba(56, 189, 248, 0.45); margin-top: -96px; position: relative; background: #0f172a;"
+/>
+
+<br />
+
+<h1>SR Rony</h1>
+<h3>Full Stack & Mobile App Developer · Dhaka, Bangladesh</h3>
 
 <!-- ========================================================= -->
 <!-- ANIMATED TYPING HEADER                                    -->
 <!-- ========================================================= -->
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Senior+Full+Stack+Engineer;Building+Scalable+Web+Applications;Designing+Robust+REST+APIs;Shipping+Production-Ready+Software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Full+Stack+%26+Mobile+App+Developer;Building+Scalable+Web+%26+Mobile+Apps;Designing+Production-Ready+REST+APIs;Shipping+Software+That+Users+Rely+On)](https://git.io/typing-svg)
 
 <br />
 
@@ -18,9 +40,9 @@
 <!-- VISITOR COUNTER & QUICK BADGES                            -->
 <!-- ========================================================= -->
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0f172a&style=for-the-badge)
-![GitHub User](https://img.shields.io/badge/GitHub-YOUR_USERNAME-181717?style=for-the-badge&logo=github&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Earth-334155?style=for-the-badge&logo=google-earth&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=SR-Rony&label=Profile%20Views&color=0f172a&style=for-the-badge)
+![GitHub User](https://img.shields.io/badge/GitHub-SR--Rony-181717?style=for-the-badge&logo=github&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-334155?style=for-the-badge&logo=google-earth&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Available%20for%20Opportunities-059669?style=for-the-badge)
 
 </div>
@@ -33,10 +55,34 @@
 
 <div align="center">
 
-### Hi, I'm **YOUR_NAME** — a Full Stack Developer focused on building reliable, performant, and user-centered software.
+### Hi, I'm **SR Rony** — a Full Stack & Mobile App Developer who builds reliable, performant, and user-centered software.
 
-I design and ship end-to-end web applications — from polished interfaces to scalable backends and cloud deployments.  
-I care about clean architecture, thoughtful UX, and code that holds up in production.
+I craft fast, scalable digital products — from pixel-perfect React & Next.js interfaces and cross-platform React Native apps to secure, production-ready Node.js, NestJS and Express backends. Based in Dhaka, Bangladesh, collaborating with clients and teams worldwide.
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**3+ Years**  
+Professional Experience
+
+</td>
+<td align="center" width="33%">
+
+**Web + Mobile**  
+Full Stack Delivery
+
+</td>
+<td align="center" width="33%">
+
+**Production**  
+Deployment Focus
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/wave.svg" alt="" width="100%" style="max-width: 920px;" />
 
 </div>
 
@@ -48,23 +94,51 @@ I care about clean architecture, thoughtful UX, and code that holds up in produc
 
 ## About Me
 
+<table>
+<tr>
+<td width="220" align="center" valign="top">
+
+<img
+  src="./assets/profile.png"
+  alt="SR Rony"
+  width="180"
+  height="180"
+  style="border-radius: 50%; object-fit: cover; border: 4px solid #0f172a; box-shadow: 0 0 0 3px #38bdf8, 0 0 0 6px #6366f1, 0 0 24px rgba(56, 189, 248, 0.35); background: #0f172a;"
+/>
+
+<br />
+
+**SR Rony**  
+Full Stack & Mobile App Developer
+
+</td>
+<td valign="top">
+
 ```yaml
-name: YOUR_NAME
-role: Full Stack Developer
-location: Earth
-focus: Scalable Web Applications & Cloud Systems
+name: SR Rony
+role: Full Stack & Mobile App Developer
+location: Dhaka, Bangladesh
+company: Codezyne
+focus: Web Applications, Mobile Apps & Cloud Systems
 currently_learning: System Design, Performance Optimization, Cloud Architecture
+languages:
+  english: Professional
+  bengali: Native
 interests:
   - Learning Management Systems (LMS)
   - REST API Design
+  - React Native & Cross-Platform Apps
   - Production Deployments
-  - Security-First Development
-fun_fact: I enjoy turning complex problems into simple, maintainable solutions.
+fun_fact: I enjoy turning complex ideas into clean, high-performance experiences.
 ```
 
-I'm a Full Stack Developer who builds **Learning Management Systems**, **full stack web applications**, **REST APIs**, and **cloud-based products** that are designed to scale.
+</td>
+</tr>
+</table>
 
-My work spans the entire development lifecycle — architecture, implementation, testing, deployment, and optimization. I prioritize clarity in code, consistency in design, and reliability in production environments.
+I'm a results-driven **Full Stack and Mobile App Developer** who builds **Learning Management Systems**, **full stack web applications**, **REST APIs**, and **cloud-based products** designed to scale.
+
+My work spans the entire development lifecycle — architecture, implementation, testing, deployment, and optimization. I translate complex UI/UX designs into high-performance, accessible interfaces and collaborate across remote, cross-functional teams.
 
 <br />
 
@@ -79,10 +153,10 @@ My work spans the entire development lifecycle — architecture, implementation,
 <td width="50%" valign="top">
 
 **Building**
-- Production-grade LMS platforms
-- Full stack web applications with modern tooling
-- Secure and well-documented REST APIs
-- Cloud-native deployments on AWS
+- Production-grade LMS platforms (Moinamoti, Skillophy)
+- Full stack web and mobile applications
+- Secure REST APIs with JWT & RBAC
+- Cloud deployments on Vercel, AWS & Linux
 
 </td>
 <td width="50%" valign="top">
@@ -90,7 +164,7 @@ My work spans the entire development lifecycle — architecture, implementation,
 **Improving**
 - System design and distributed architecture
 - Application performance and observability
-- Cyber security practices in web applications
+- React Native and cross-platform development
 - Developer experience and workflow automation
 
 </td>
@@ -117,7 +191,7 @@ My work spans the entire development lifecycle — architecture, implementation,
 <br />
 
 <!-- Skill Icons -->
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,py,flask,mongodb,postgres,prisma,tailwind,redux,docker,aws,git,github,linux&perline=9)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,nestjs,mongodb,postgres,prisma,tailwind,redux,docker,aws,git,github,linux,vercel&perline=9)](https://skillicons.dev)
 
 </div>
 
@@ -146,10 +220,10 @@ My work spans the entire development lifecycle — architecture, implementation,
 <div align="center">
 
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
 [![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![REST API](https://img.shields.io/badge/REST-API-334155?style=for-the-badge&logo=fastapi&logoColor=white)](https://restfulapi.net/)
+[![REST API](https://img.shields.io/badge/REST-API-334155?style=for-the-badge&logo=swagger&logoColor=white)](https://restfulapi.net/)
+[![JWT](https://img.shields.io/badge/JWT-Auth-6366F1?style=for-the-badge&logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
 
 </div>
 
@@ -174,7 +248,9 @@ My work spans the entire development lifecycle — architecture, implementation,
 <div align="center">
 
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
-[![Cloud Computing](https://img.shields.io/badge/Cloud-Computing-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white)](https://aws.amazon.com/what-is-cloud-computing/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+[![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)](https://cloudinary.com/)
 
 </div>
 
@@ -187,6 +263,8 @@ My work spans the entire development lifecycle — architecture, implementation,
 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
+[![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
+[![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)](https://pm2.keymetrics.io/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 
@@ -200,9 +278,11 @@ My work spans the entire development lifecycle — architecture, implementation,
 <div align="center">
 
 [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
+[![Cursor](https://img.shields.io/badge/Cursor-AI-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
-[![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
+[![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
 
 </div>
 
@@ -213,11 +293,11 @@ My work spans the entire development lifecycle — architecture, implementation,
 
 <div align="center">
 
-[![System Design](https://img.shields.io/badge/System-Design-6366F1?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![REST APIs](https://img.shields.io/badge/REST-APIs-059669?style=for-the-badge&logo=swagger&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Cyber Security](https://img.shields.io/badge/Cyber-Security-DC2626?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Performance](https://img.shields.io/badge/Performance-Optimization-F59E0B?style=for-the-badge&logo=speedtest&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Clean Code](https://img.shields.io/badge/Clean-Code-334155?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![System Design](https://img.shields.io/badge/System-Design-6366F1?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://github.com/SR-Rony)
+[![REST APIs](https://img.shields.io/badge/REST-APIs-059669?style=for-the-badge&logo=swagger&logoColor=white)](https://github.com/SR-Rony)
+[![Cyber Security](https://img.shields.io/badge/Cyber-Security-DC2626?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/SR-Rony)
+[![Performance](https://img.shields.io/badge/Performance-Optimization-F59E0B?style=for-the-badge&logo=speedtest&logoColor=white)](https://github.com/SR-Rony)
+[![Clean Code](https://img.shields.io/badge/Clean-Code-334155?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/SR-Rony)
 
 </div>
 
@@ -233,14 +313,14 @@ My work spans the entire development lifecycle — architecture, implementation,
 
 <!-- GitHub Stats Card -->
 <img
-  src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyo_night&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&border_radius=12&include_all_commits=true&count_private=true"
+  src="https://github-readme-stats.vercel.app/api?username=SR-Rony&show_icons=true&theme=tokyo_night&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=38bdf8&border_radius=12&include_all_commits=true&count_private=true"
   alt="GitHub Stats"
   height="180"
 />
 
 <!-- GitHub Streak Stats -->
 <img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyo_night&hide_border=true&background=0f172a&stroke=334155&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8&border_radius=12"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=SR-Rony&theme=tokyo_night&hide_border=true&background=0f172a&stroke=334155&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8&border_radius=12"
   alt="GitHub Streak"
   height="180"
 />
@@ -253,14 +333,14 @@ My work spans the entire development lifecycle — architecture, implementation,
 
 <!-- Top Languages -->
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyo_night&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&border_radius=12&langs_count=8"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=SR-Rony&layout=compact&theme=tokyo_night&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&border_radius=12&langs_count=8"
   alt="Top Languages"
   height="180"
 />
 
 <!-- GitHub Trophy -->
 <img
-  src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4"
+  src="https://github-profile-trophy.vercel.app/?username=SR-Rony&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4"
   alt="GitHub Trophy"
 />
 
@@ -273,9 +353,16 @@ My work spans the entire development lifecycle — architecture, implementation,
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=334155&point=38bdf8&area=true&area_color=1e293b&custom_title=Contribution%20Activity&radius=12)](https://github.com/YOUR_USERNAME)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SR-Rony&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=334155&point=38bdf8&area=true&area_color=1e293b&custom_title=Contribution%20Activity&radius=12)](https://github.com/SR-Rony)
 
 </div>
+
+<br />
+
+<!-- Contribution Snake -->
+### Contribution Snake
+
+![Snake animation](./assets/animations/contribution-snake.svg)
 
 <br />
 
@@ -291,17 +378,49 @@ My work spans the entire development lifecycle — architecture, implementation,
 <tr>
 <td width="50%" valign="top">
 
-<!-- LMS Platform -->
-### LMS Platform
+<!-- Moinamoti LMS -->
+### Moinamoti LMS
 
-[![LMS](https://img.shields.io/badge/LMS-Platform-6366F1?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://github.com/YOUR_USERNAME/lms-platform)
+[![LMS](https://img.shields.io/badge/Moinamoti-LMS-6366F1?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
-A full-featured **Learning Management System** with course management, user roles, progress tracking, and an admin dashboard.
+Multi-role **Learning Management System** with dedicated dashboards for Students, Tutors and Admins, secure transactions and full course lifecycle modules.
 
-**Stack:** `Next.js` · `TypeScript` · `Node.js` · `MongoDB` · `Tailwind CSS`
+**Stack:** `Next.js` · `NestJS` · `PostgreSQL` · `Prisma` · `Tailwind CSS`
 
-[![Repo](https://img.shields.io/badge/Repository-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/lms-platform)
-[![Demo](https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_WEBSITE)
+[![Portfolio](https://img.shields.io/badge/View-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+[![Demo](https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+<!-- Skillophy LMS -->
+### Skillophy LMS
+
+[![LMS](https://img.shields.io/badge/Skillophy-LMS-0EA5E9?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+
+Enterprise-grade **LMS** focused on performance and security, with complex role-based access management and modern dashboards.
+
+**Stack:** `Next.js` · `NestJS` · `PostgreSQL`
+
+[![Portfolio](https://img.shields.io/badge/View-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+[![Demo](https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<!-- VolthBD -->
+### VolthBD
+
+[![E-commerce](https://img.shields.io/badge/VolthBD-E--Commerce-F59E0B?style=for-the-badge&logo=shopify&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+
+End-to-end **e-commerce platform** with custom catalogs, dynamic carts, secure checkout and stable payment gateway integration.
+
+**Stack:** `Next.js` · `Node.js` · `MongoDB`
+
+[![Portfolio](https://img.shields.io/badge/View-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+[![Demo](https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -309,63 +428,31 @@ A full-featured **Learning Management System** with course management, user role
 <!-- Portfolio Website -->
 ### Portfolio Website
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/YOUR_USERNAME/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 A modern, responsive **portfolio website** with optimized performance, clean design, and structured project showcases.
 
 **Stack:** `Next.js` · `React` · `TypeScript` · `Tailwind CSS`
 
-[![Repo](https://img.shields.io/badge/Repository-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/portfolio)
-[![Demo](https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<!-- REST API -->
-### REST API
-
-[![API](https://img.shields.io/badge/REST-API-059669?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/YOUR_USERNAME/rest-api)
-
-A production-ready **REST API** with authentication, validation, rate limiting, and comprehensive endpoint documentation.
-
-**Stack:** `Node.js` · `Express.js` · `PostgreSQL` · `Prisma` · `JWT`
-
-[![Repo](https://img.shields.io/badge/Repository-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/rest-api)
-[![Docs](https://img.shields.io/badge/API-Docs-6366F1?style=for-the-badge&logo=swagger&logoColor=white)](YOUR_WEBSITE)
-
-</td>
-<td width="50%" valign="top">
-
-<!-- Python Project -->
-### Python Project
-
-[![Python](https://img.shields.io/badge/Python-Project-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/YOUR_USERNAME/python-project)
-
-A **Python application** demonstrating backend logic, data processing, and clean modular architecture with Flask.
-
-**Stack:** `Python` · `Flask` · `PostgreSQL` · `Docker`
-
-[![Repo](https://img.shields.io/badge/Repository-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/python-project)
-[![Demo](https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=render&logoColor=white)](YOUR_WEBSITE)
+[![Live Site](https://img.shields.io/badge/Live-Site-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+[![Contact](https://img.shields.io/badge/Contact-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srronydeveloper@gmail.com)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" colspan="2">
 
-<!-- Open Source Project -->
-### Open Source Project
+<!-- REST API -->
+### REST API Platform
 
-[![Open Source](https://img.shields.io/badge/Open-Source-Contribution-F59E0B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/YOUR_USERNAME/open-source-project)
+[![API](https://img.shields.io/badge/REST-API-059669?style=for-the-badge&logo=swagger&logoColor=white)](https://github.com/SR-Rony)
 
-An **open source tool** built for the developer community — focused on solving a real problem with clean documentation and contributor-friendly setup.
+A production-ready **REST API** with JWT authentication, RBAC, validation, and comprehensive endpoint documentation.
 
-**Stack:** `TypeScript` · `Node.js` · `React` · `Docker`
+**Stack:** `Node.js` · `NestJS` · `PostgreSQL` · `Prisma` · `JWT`
 
-[![Repo](https://img.shields.io/badge/Repository-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/open-source-project)
-[![Contributing](https://img.shields.io/badge/Contributing-Welcome-334155?style=for-the-badge&logo=git&logoColor=white)](https://github.com/YOUR_USERNAME/open-source-project/blob/main/CONTRIBUTING.md)
+[![GitHub](https://img.shields.io/badge/Repositories-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SR-Rony?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/All-Projects-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 </td>
 </tr>
@@ -384,16 +471,21 @@ An **open source tool** built for the developer community — focused on solving
 ```mermaid
 timeline
     title Professional Growth Path
-    2024 : Master Full Stack Foundations
-         : React, Next.js, Node.js, Express
-         : MongoDB & PostgreSQL with Prisma
-    2025 : Deepen Backend & Cloud Skills
-         : AWS Services & Docker Workflows
-         : System Design & API Architecture
-    2026 : Scale & Optimize
-         : Performance Engineering
-         : Cyber Security Best Practices
-         : Open Source Leadership
+    2022 : Freelance Front-End Developer
+         : Responsive websites for international clients
+         : Figma to production workflows
+    2023 : Remote Full-Stack — Dottyper
+         : React, Next.js & Node.js at scale
+         : Global stakeholder collaboration
+    2024 : Remote Full-Stack — International IT
+         : End-to-end feature delivery
+         : Agile remote engineering
+    2025 : Full-Stack Developer — Codezyne
+         : Production LMS & enterprise apps
+         : NestJS, Prisma & cloud deployments
+    2026 : Scale & Lead
+         : System design & mobile apps
+         : Open source contributions
 ```
 
 <br />
@@ -420,9 +512,9 @@ timeline
 |:-----:|:------|:------|
 | **Plan** | Requirements, architecture, tech decisions | GitHub Issues, Diagrams, Documentation |
 | **Design** | UI structure, API contracts, data models | Figma, OpenAPI, Prisma Schema |
-| **Build** | Frontend, backend, integrations | React, Next.js, Node.js, Flask |
+| **Build** | Frontend, backend, mobile integrations | React, Next.js, NestJS, React Native |
 | **Test** | Quality assurance, security validation | Jest, Postman, ESLint, Manual QA |
-| **Ship** | Deployment, monitoring, iteration | Docker, AWS, GitHub Actions, Vercel |
+| **Ship** | Deployment, monitoring, iteration | Docker, Vercel, AWS, GitHub Actions |
 
 <br />
 
@@ -436,9 +528,9 @@ timeline
 
 I believe in building in public and contributing to tools that make developers more productive.
 
-[![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-F59E0B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Pull Requests](https://img.shields.io/badge/Pull%20Requests-Welcome-059669?style=for-the-badge&logo=git&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![Issues](https://img.shields.io/badge/Issues-Welcome-6366F1?style=for-the-badge&logo=githubissues&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-F59E0B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/SR-Rony)
+[![Pull Requests](https://img.shields.io/badge/Pull%20Requests-Welcome-059669?style=for-the-badge&logo=git&logoColor=white)](https://github.com/SR-Rony)
+[![Issues](https://img.shields.io/badge/Issues-Welcome-6366F1?style=for-the-badge&logo=githubissues&logoColor=white)](https://github.com/SR-Rony)
 
 </div>
 
@@ -447,7 +539,7 @@ I believe in building in public and contributing to tools that make developers m
 <!-- Open Source Stats -->
 <div align="center">
 
-[![GitHub Contributor Stats](https://github-contributor-stats.vercel.app/api?username=YOUR_USERNAME&limit=5&combine_all_yearly_contributions=true&theme=tokyo_night&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&border_radius=12)](https://github.com/YOUR_USERNAME)
+[![GitHub Contributor Stats](https://github-contributor-stats.vercel.app/api?username=SR-Rony&limit=5&combine_all_yearly_contributions=true&theme=tokyo_night&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&border_radius=12)](https://github.com/SR-Rony)
 
 </div>
 
@@ -512,11 +604,11 @@ Delivered learning platforms with role-based access and progress tracking.
 
 <div align="center">
 
-I'm open to collaborating on interesting projects, discussing full stack engineering, or exploring new opportunities.
+I'm open to full-stack and mobile app opportunities, freelance projects, and collaborations.
 
-[![Email](https://img.shields.io/badge/Email-YOUR_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-YOUR_PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO)
-[![Website](https://img.shields.io/badge/Website-YOUR_WEBSITE-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_WEBSITE)
+[![Email](https://img.shields.io/badge/Email-srronydeveloper@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srronydeveloper@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sr--portfolio--lac.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+[![Website](https://img.shields.io/badge/Website-sr--portfolio--lac.vercel.app-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 </div>
 
@@ -530,11 +622,9 @@ I'm open to collaborating on interesting projects, discussing full stack enginee
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR_USERNAME-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
-[![X](https://img.shields.io/badge/X-YOUR_X-000000?style=for-the-badge&logo=x&logoColor=white)](YOUR_X)
-[![Instagram](https://img.shields.io/badge/Instagram-YOUR_INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM)
-[![Discord](https://img.shields.io/badge/Discord-YOUR_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD)
+[![GitHub](https://img.shields.io/badge/GitHub-SR--Rony-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SR-Rony)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sr--rony-100520418-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sr-rony-100520418/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 </div>
 
@@ -550,9 +640,9 @@ I'm open to collaborating on interesting projects, discussing full stack enginee
 
 If you find my work useful, a star on any repository goes a long way.
 
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-Me-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/YOUR_USERNAME)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-Support-F59E0B?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/YOUR_USERNAME)
-[![Star Repos](https://img.shields.io/badge/Star-My%20Repositories-FBBF24?style=for-the-badge&logo=github&logoColor=black)](https://github.com/YOUR_USERNAME?tab=repositories)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-Me-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/SR-Rony)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-Support-F59E0B?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/SR-Rony)
+[![Star Repos](https://img.shields.io/badge/Star-My%20Repositories-FBBF24?style=for-the-badge&logo=github&logoColor=black)](https://github.com/SR-Rony?tab=repositories)
 
 </div>
 
@@ -586,19 +676,20 @@ If you find my work useful, a star on any repository goes a long way.
 
 ---
 
-**YOUR_NAME** · Full Stack Developer
+**SR Rony** · Full Stack & Mobile App Developer
 
 Built with focus. Shipped with care.
 
 <br />
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:334155,100:0f172a&height=120&section=footer&fontSize=14&fontColor=94a3b8&animation=twinkling)
+<img src="./assets/footer.svg" alt="Footer" width="100%" style="max-width: 920px; border-radius: 12px;" />
 
 <br />
 
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-July%202026-334155?style=flat-square)](https://github.com/YOUR_USERNAME)
-[![Made With](https://img.shields.io/badge/Made%20With-Markdown-38BDF8?style=flat-square&logo=markdown&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![License](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](https://github.com/YOUR_USERNAME)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-July%202026-334155?style=flat-square)](https://github.com/SR-Rony)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0EA5E9?style=flat-square&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
+[![Docs](https://img.shields.io/badge/Docs-Setup%20Guide-38BDF8?style=flat-square&logo=readthedocs&logoColor=white)](./docs/setup.md)
+[![License](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](https://github.com/SR-Rony)
 
 <br />
 

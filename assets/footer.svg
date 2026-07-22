@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="140" fill="url(#footerBg)"/>
+  <path fill="#0f172a" d="M0,0 C300,60 900,60 1200,0 L1200,30 L0,30 Z" opacity="0.5"/>
+  <text x="600" y="78" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600">SR Rony · Full Stack Developer</text>
+  <text x="600" y="108" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Built with focus. Shipped with care.</text>
+</svg>

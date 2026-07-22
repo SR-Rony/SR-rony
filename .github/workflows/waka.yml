@@ -1,0 +1,27 @@
+name: WakaTime Stats
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+jobs:
+  waka:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SECTION_NAME: waka
+          BLOCKS: >-
+            ? ? languages
+            ? editors
+            ? categories
+            ? projects
+          COMMIT_MESSAGE: "chore: update WakaTime stats"
