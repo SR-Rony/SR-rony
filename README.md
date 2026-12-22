@@ -30,7 +30,7 @@
 <!-- ANIMATED TYPING HEADER                                    -->
 <!-- ========================================================= -->
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Senior+Full+Stack+%26+Mobile+Developer;5%2B+Years+Professional+Experience;Building+Scalable+Web+%26+Mobile+Apps;Shipping+Production-Ready+Software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Senior+Full+Stack+%26+Mobile+App+Developer;7%2B+Years+of+Professional+Experience;Architecting+Scalable+Web+%26+Mobile+Systems;Shipping+Production-Ready+Software+End-to-End)](https://git.io/typing-svg)
 
 <br />
 
@@ -39,7 +39,7 @@
 <!-- ========================================================= -->
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SR-Rony&label=Profile%20Views&color=0f172a&style=for-the-badge)
-![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-6366F1?style=for-the-badge&logo=briefcase&logoColor=white)
+![Experience](https://img.shields.io/badge/Experience-7%2B%20Years-6366F1?style=for-the-badge&logo=briefcase&logoColor=white)
 ![GitHub User](https://img.shields.io/badge/GitHub-SR--Rony-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Location](https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-334155?style=for-the-badge&logo=google-earth&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-059669?style=for-the-badge)
@@ -54,15 +54,15 @@
 
 <div align="center">
 
-### Hi, I'm **SR Rony** — a Senior Full Stack & Mobile App Developer with **5+ years** of professional experience.
+### Hi, I'm **SR Rony** — a Senior Full Stack & Mobile App Developer with **7+ years** of professional experience.
 
-I craft fast, scalable digital products — from pixel-perfect React & Next.js interfaces and cross-platform React Native apps to secure, production-ready Node.js, NestJS and Express backends. Based in Dhaka, Bangladesh, collaborating with clients and teams worldwide.
+I architect and deliver fast, scalable digital products — from pixel-perfect React & Next.js interfaces and cross-platform React Native apps to secure, production-ready Node.js, NestJS, and Express backends. Based in Dhaka, Bangladesh, collaborating with engineering teams and clients worldwide.
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-**5+ Years**  
+**7+ Years**  
 Professional Experience
 
 </td>
@@ -116,19 +116,19 @@ Senior Full Stack & Mobile App Developer
 ```yaml
 name: SR Rony
 role: Senior Full Stack & Mobile App Developer
-experience: 5+ years professional
+experience: 7+ years professional
 location: Dhaka, Bangladesh
-company: Codezyne
+company: CodeZyne
 focus: Web Applications, Mobile Apps & Cloud Systems
-currently_learning: System Design, Performance Optimization, Cloud Architecture
+currently_learning: System Design, Distributed Architecture & Cloud Observability
 languages:
   english: Professional
   bengali: Native
 interests:
   - Learning Management Systems (LMS)
-  - REST API Design
+  - Scalable REST API Design
   - React Native & Cross-Platform Apps
-  - Production Deployments
+  - Cloud Infrastructure & Production Deployments
 fun_fact: I enjoy turning complex ideas into clean, high-performance experiences.
 ```
 
@@ -136,9 +136,9 @@ fun_fact: I enjoy turning complex ideas into clean, high-performance experiences
 </tr>
 </table>
 
-I'm a results-driven **Senior Full Stack and Mobile App Developer** with **5+ years of professional experience** building **Learning Management Systems**, **full stack web applications**, **REST APIs**, and **cloud-based products** designed to scale.
+I'm a results-driven **Senior Full Stack and Mobile App Developer** with **7+ years of professional experience** building **Learning Management Systems**, **enterprise web applications**, **secure REST APIs**, and **cloud-native products** designed to scale.
 
-My work spans the entire development lifecycle — architecture, implementation, testing, deployment, and optimization. I translate complex UI/UX designs into high-performance, accessible interfaces and collaborate across remote, cross-functional teams.
+My work spans the entire software development lifecycle — system architecture, UI/UX implementation, automated testing, CI/CD deployment, and performance optimization. I translate complex product requirements into resilient, accessible applications and collaborate seamlessly across remote, cross-functional teams.
 
 <br />
 
@@ -285,7 +285,7 @@ My work spans the entire development lifecycle — architecture, implementation,
 
 <br />
 
-<!-- DevOps -->
+<!-- Version Control -->
 ### Version Control
 
 <div align="center">
@@ -508,32 +508,35 @@ A production-ready **REST API** with JWT authentication, RBAC, validation, and c
 <br />
 
 <!-- ========================================================= -->
-<!-- LEARNING ROADMAP                                          -->
+<!-- CAREER & LEARNING ROADMAP                                 -->
 <!-- ========================================================= -->
 
-## Learning Roadmap
+## Career & Engineering Journey
 
 ```mermaid
 timeline
-    title Professional Growth Path
-    2021 : Started Professional Development
-         : Front-end foundations and client projects
-         : HTML, CSS, JavaScript, React
-    2022 : Freelance Front-End Developer
-         : Responsive websites for international clients
-         : Figma to production workflows
-    2023 : Remote Full-Stack - Dottyper
+    title 7+ Years of Professional Growth
+    2019 - 2020 : Software Engineering Foundations
+                : Core web fundamentals & early client builds
+                : HTML5, CSS3, JavaScript, React
+    2021 : Full-Stack & Frontend Specialization
+         : Production web apps and component systems
+         : React, Node.js, REST APIs, MongoDB
+    2022 : Freelance Full-Stack Developer
+         : End-to-end delivery for international clients
+         : Figma-to-production & responsive architecture
+    2023 : Remote Full-Stack Engineer - Dottyper
          : React, Next.js and Node.js at scale
          : Global stakeholder collaboration
-    2024 : Remote Full-Stack - International IT
-         : End-to-end feature delivery
-         : Agile remote engineering
-    2025 : Full-Stack Developer - Codezyne
-         : Production LMS and enterprise apps
-         : NestJS, Prisma and cloud deployments
-    2026 : Senior Engineer Path
-         : System design and mobile apps
-         : Open source and mentorship
+    2024 : Remote Full-Stack Engineer - International IT
+         : Cross-functional agile feature delivery
+         : Scalable APIs & database optimization
+    2025 : Full-Stack Developer - CodeZyne
+         : Production LMS and enterprise platforms
+         : NestJS, Prisma, PostgreSQL & cloud deployments
+    2026 : Senior Full Stack & Mobile Engineer
+         : System design, React Native & cloud architecture
+         : Engineering leadership, open source & mentorship
 ```
 
 <br />
@@ -594,7 +597,7 @@ I believe in building in public and contributing to tools that make developers m
 <tr>
 <td align="center" width="25%">
 
-**5+ Years**
+**7+ Years**
 Professional experience across freelance, remote, and product teams.
 
 </td>
@@ -647,7 +650,6 @@ I'm open to full-stack and mobile app opportunities, freelance projects, and col
 
 [![Email](https://img.shields.io/badge/Email-srronydeveloper@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srronydeveloper@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sr--portfolio--lac.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
-[![Website](https://img.shields.io/badge/Website-sr--portfolio--lac.vercel.app-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 </div>
 
@@ -662,7 +664,7 @@ I'm open to full-stack and mobile app opportunities, freelance projects, and col
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-SR--Rony-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SR-Rony)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sr--rony-100520418-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sr-rony-100520418/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-SR%20Rony-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sr-rony-100520418/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 
 </div>
@@ -725,7 +727,7 @@ Built with focus. Shipped with care.
 
 <br />
 
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-July%202026-334155?style=flat-square)](https://github.com/SR-Rony)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-334155?style=flat-square)](https://github.com/SR-Rony)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-0EA5E9?style=flat-square&logo=vercel&logoColor=white)](https://sr-portfolio-lac.vercel.app/)
 [![Docs](https://img.shields.io/badge/Docs-Setup%20Guide-38BDF8?style=flat-square&logo=readthedocs&logoColor=white)](./docs/setup.md)
 [![License](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](https://github.com/SR-Rony)
